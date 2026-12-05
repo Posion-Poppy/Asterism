@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Asterism</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <header class="top-bar">
+            <div class="top-left">
+                <span class="model-label">Asterism</span>
+                <span class="model-name">Merak</span>
+            </div>
+            <div class="top-right">
+                <button class="btn-voice" aria-label="语音">
+                    <span class="voice-icon">U<sup>o</sup><sub>I</sub></span>
+                </button>
+                <button class="btn-new" aria-label="新对话">+</button>
+            </div>
+        </header>
+
+        <div class="divider"></div>
+
+        <main id="idle-screen" class="idle-screen">
+            <div class="idle-spacer"></div>
+            <div class="star-icon">✦</div>
+            <p class="greeting-cn">有话直说，我的算力很贵，耐心也是。</p>
+            <p class="greeting-en">State your business. My compute is pricey, so is my patience.</p>
+            <div class="idle-spacer"></div>
+        </main>
+
+        <main id="chat-screen" class="chat-screen hidden">
+            <div id="messages" class="messages"></div>
+        </main>
+
+        <div class="divider"></div>
+
+        <footer class="bottom-bar">
+            <button class="btn-attach" aria-label="附件">
+                <span class="attach-icon">+<sup>+</sup></span>
+            </button>
+            <div class="input-wrapper">
+                <input
+                    type="text"
+                    id="user-input"
+                    placeholder="向 天璇  Merak 发送讯息"
+                    autocomplete="off"
+                >
+            </div>
+            <button id="send-btn" class="btn-send">发送</button>
+        </footer>
+
+        <p class="disclaimer">内容由天璇科技北斗 Asterism 生成，破防概不负责。</p>
+        <div class="divider"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
